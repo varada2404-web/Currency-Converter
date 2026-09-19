@@ -1,0 +1,11 @@
+body {
+      background:black;
+    }
+    .converter-card {
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 15px;
+      background-color:grey;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
